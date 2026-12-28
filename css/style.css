@@ -296,7 +296,7 @@ header p {
 .card-pedido button:hover {
     background-color: #922626;
 }
-.card-pedido #btn-pronto {
+.card-pedido .btn-pronto {
     background-color: rgb(3, 238, 3);
     color: white;
     border: none;
@@ -307,7 +307,7 @@ header p {
     font-weight: bold;
 }
 
-.card-pedido #btn-pronto:hover {
+.card-pedido .btn-pronto:hover {
     background-color: rgb(5, 112, 5);
 }
 
