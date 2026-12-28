@@ -226,6 +226,7 @@ function criarCartao(dados) {
     );
     // botao remover
     const botaoRemover = document.createElement("button");
+    botaoRemover.className = "btn-remover"
     botaoRemover.textContent = "Remover";
     botaoRemover.type = "button";
     botaoRemover.addEventListener("click", function() {

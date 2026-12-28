@@ -282,7 +282,7 @@ header p {
     margin-top: 12px;
 }
 
-.card-pedido button {
+.card-pedido .btn-remover{
     background-color: #b83232;
     color: white;
     border: none;
@@ -293,7 +293,7 @@ header p {
     font-weight: bold;
 }
 
-.card-pedido button:hover {
+.card-pedido .btn-remover:hover {
     background-color: #922626;
 }
 .card-pedido .btn-pronto {
