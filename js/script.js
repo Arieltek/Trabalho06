@@ -232,6 +232,10 @@ function criarCartao(dados) {
         cartao.remove();
         atualizarResumo();
     });
+
+     cartao.appendChild(botaoRemover);
+   
+
     const botaoPronto = document.createElement("button");
     botaoPronto.textContent = "Pronto"
     botaoPronto.type = "button";
@@ -240,7 +244,6 @@ function criarCartao(dados) {
     });
 
     cartao.appendChild(botaoPronto);
-    cartao.appendChild(botaoRemover);
     return cartao;
 
 }
