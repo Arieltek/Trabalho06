@@ -232,7 +232,14 @@ function criarCartao(dados) {
         cartao.remove();
         atualizarResumo();
     });
+    const botaoPronto = document.createElement("button");
+    botaoPronto.textContent = "Pronto"
+    botaoPronto.type = "button";
+    botaoPronto.addEventListener("click",function(){
+        atualizarResumo();
+    });
 
+    cartao.appendChild(botaoPronto);
     cartao.appendChild(botaoRemover);
     return cartao;
 
