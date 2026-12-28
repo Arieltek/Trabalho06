@@ -241,7 +241,10 @@ function criarCartao(dados) {
     botaoPronto.className = "btn-pronto"
     botaoPronto.textContent = "Pronto"
     botaoPronto.type = "button";
+    
     botaoPronto.addEventListener("click",function(){
+        botaoPronto.textContent = "Concluído";
+        botaoPronto.classList.add("Ativo");
 
         atualizarResumo();
     });
